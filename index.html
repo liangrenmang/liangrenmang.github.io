@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>liangrenmang 的个人主页</title>
+  <meta name="description" content="liangrenmang 的个人主页与学习笔记" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">liangrenmang.github.io</span>
+      <div class="nav-links">
+        <a href="#about">关于我</a>
+        <a href="#skills">我的技能</a>
+        <a href="#notes">学习笔记</a>
+        <a href="https://github.com/liangrenmang" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <!-- 想改名字？把下面的 liangrenmang 换成你的昵称，保存后 Commit + Push 即可 -->
+      <p class="badge">👋 欢迎来到我的小站</p>
+      <h1>你好，我是 <span>liangrenmang</span></h1>
+      <p class="subtitle">这里是我的个人主页。我正在学习使用 GitHub 个人仓库、记录学习笔记，并分享自己的小项目。</p>
+      <div class="hero-btns">
+        <a class="btn primary" href="https://github.com/liangrenmang" target="_blank" rel="noopener">访问我的 GitHub 仓库</a>
+        <a class="btn ghost" href="#about">认识我一下</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>关于我</h2>
+      <p>欢迎来到我的线上角落！这个网站托管在 GitHub Pages 上，代码全部存放在我的同名个人仓库 <code>liangrenmang/liangrenmang.github.io</code> 中。</p>
+      <p class="muted">（小提示：打开仓库里的 index.html，直接改这段文字并保存，再 Push 一次，网页内容就会更新。）</p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>正在学习 &amp; 使用</h2>
+      <div class="tags">
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">GitHub Desktop</span>
+        <span class="tag">HTML 网页</span>
+        <span class="tag">持续学习中…</span>
+      </div>
+    </section>
+
+    <section id="notes" class="card">
+      <h2>学习笔记</h2>
+      <ul class="timeline">
+        <li>
+          <strong>第一天：拥有自己的个人主页</strong>
+          <p>学会了 Commit（本地提交）和 Push（推送到云端）的区别，并成功把网页部署到了 GitHub Pages。</p>
+        </li>
+        <li>
+          <strong>下一步想做的事</strong>
+          <p>在这里记录我的学习心得、整理常用工具，或者放一个自己做的小作品。</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> liangrenmang · 使用 GitHub Pages 免费托管</p>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
