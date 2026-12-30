@@ -4,6 +4,14 @@
 
 🌐 在线地址：<https://liangrenmang.github.io>
 
+## 已收藏的 GitHub 热门项目（Fork 到本账号）
+
+以下三个项目来自 GitHub Trending 当日榜单前三名，已通过 Fork 添加到本账号仓库列表，并在个人主页展示：
+
+1. [liangrenmang/agent-sprite-forge](https://github.com/liangrenmang/agent-sprite-forge) — 原作者：[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)（AI 生成 2D 游戏素材）
+2. [liangrenmang/Decepticon](https://github.com/liangrenmang/Decepticon) — 原作者：[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)（红队自动化测试智能体）
+3. [liangrenmang/Horizon](https://github.com/liangrenmang/Horizon) — 原作者：[Thysrael/Horizon](https://github.com/Thysrael/Horizon)（个人 AI 新闻雷达）
+
 ## 怎么修改这个网站？
 
 1. 用记事本或代码编辑器打开本文件夹里的 `index.html`。
